@@ -1,0 +1,10 @@
+name = "lmgctfy"
+main = "src/index.js"
+compatibility_date = "2024-12-01"
+
+[vars]
+BASE_URL = "https://lmgctfy.workers.dev"
+
+[[kv_namespaces]]
+binding = "OAUTH_STORE"
+id = "PLACEHOLDER" # Replace after: npx wrangler kv namespace create OAUTH_STORE
